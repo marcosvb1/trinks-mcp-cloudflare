@@ -70,7 +70,7 @@ export function loadUnidades(env: Env): Unidades {
     return {
       nomes: [UNIDADE_UNICA],
       padrao: UNIDADE_UNICA,
-      config: { [UNIDADE_UNICA]: { estabelecimentoId: env.TRINKS_ESTABELECIMENTO_ID, apiKey: "TRINKS_API_KEY" } },
+      config: { [UNIDADE_UNICA]: { estabelecimentoId: env.TRINKS_ESTABELECIMENTO_ID, apiKey: "CHAVE_API_TRINKS" } },
     };
   }
 
