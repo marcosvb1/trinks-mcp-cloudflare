@@ -17,7 +17,7 @@ export interface Env {
   TRINKS_UNIDADE_PADRAO?: string;
 
   /** Trinks API key, sent as the `X-Api-Key` header (single-unit mode). */
-  TRINKS_API_KEY?: string;
+  CHAVE_API_TRINKS?: string;
   /** Establishment id, sent as the `estabelecimentoId` header (single-unit mode). */
   TRINKS_ESTABELECIMENTO_ID?: string;
 
